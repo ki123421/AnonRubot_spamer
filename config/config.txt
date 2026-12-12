@@ -1,4 +1,4 @@
 spam_text_AnonRubot_1 = привет, д19
-spam_text_AnonRubot_2 = сливbI дев0чeK r12rzx
+spam_text_AnonRubot_2 = давай лучше тут r12rzx
 age_AnonRubot = 20
 
