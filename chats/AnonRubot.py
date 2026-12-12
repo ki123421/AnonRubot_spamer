@@ -78,7 +78,7 @@ async def start_dialog_AnonRubot(client, flag_AnonRubot):
             'Текст выше адресован людям, говорящим по-английски.'
         ]):
             if not replied_in_this_chats['status']:
-                await asyncio.sleep(1)
+                await asyncio.sleep(5)
                 await client.send_message('@AnonRubot', spam_text_AnonRubot_2)
                 replied_in_this_chats['status'] = True
                 print(await get_current_datetime(timezone), green + brigth + f"@AnonRubot >>> отправил спам текст > {count}" + ress)
