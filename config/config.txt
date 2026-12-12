@@ -1,5 +1,5 @@
 spam_text_AnonRubot_1 = привет, д19
 spam_text_AnonRubot_2 = как дела?
-spam_text_AnonRubot_2 = давай лучше в лс r12rzx
+spam_text_AnonRubot_3 = давай лучше в лс r12rzx
 age_AnonRubot = 20
 
